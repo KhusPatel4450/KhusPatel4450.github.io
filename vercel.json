@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/assets/:path*",
+      "destination": "https://cdn.jsdelivr.net/gh/KhusPatel4450/KhusPatel4450.github.io@main/assets/:path*"
+    }
+  ]
+}
