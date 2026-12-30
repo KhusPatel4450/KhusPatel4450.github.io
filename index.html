@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khush Patel | Applied AI, Data Systems &amp; Technical Product</title>
+  <meta name="description" content="Portfolio of Khush Patel, an Honours Computer Science graduate bridging production ML, Snowflake data platforms, autonomous robotics research, and client-facing product delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Khush Patel</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#work">Selected Work</a>
+        <a href="#approach">How I Work</a>
+        <a href="assets/Khush_Patel_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a class="nav-cta" href="#contact">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Applied AI &middot; Data Platforms &middot; Technical Product</p>
+          <h1>Bridging complex ML systems with the people who use them.</h1>
+          <p class="hero-lead">
+            I’m an Honours Computer Science graduate from Brock University working across enterprise forecasting,
+            open-source PyTorch optimization, autonomous drone control, and product leadership. I build real technical
+            systems, and I make them simple enough for non-technical decision-makers to trust and use.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">Explore Selected Work</a>
+            <a class="btn btn-secondary" href="assets/Khush_Patel_Resume.pdf" target="_blank" rel="noopener">
+              Download 1-Page Resume
+            </a>
+          </div>
+          <div class="hero-links">
+            <a href="https://github.com/KhusPatel4450" target="_blank" rel="noopener">GitHub &nearr;</a>
+            <span class="dot" aria-hidden="true">&middot;</span>
+            <a href="https://www.linkedin.com/in/khush-patel-820197262/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+            <span class="dot" aria-hidden="true">&middot;</span>
+            <a href="https://youtu.be/4PxMVGJY9CQ?si=32miSAed6A386AYY" target="_blank" rel="noopener">PyTorch Conf NA ’26 Talk &nearr;</a>
+            <span class="dot" aria-hidden="true">&middot;</span>
+            <a href="mailto:patelkhush433@gmail.com">patelkhush433@gmail.com</a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait">
+          <div class="portrait-frame">
+            <img src="assets/khush-patel.jpg" alt="Portrait of Khush Patel smiling outdoors" loading="eager" />
+          </div>
+          <figcaption>
+            <span>Niagara Falls, Ontario</span>
+            <span>BSc (Hons) CS &middot; Brock ’26</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Selected Work (4 Pillars) -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Four pillars of building, shipping, and aligning teams.</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by pillar">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All (6)</button>
+            <button class="filter-btn" data-filter="enterprise" role="tab" aria-selected="false">Enterprise AI &amp; Data</button>
+            <button class="filter-btn" data-filter="research" role="tab" aria-selected="false">Research &amp; Open Source</button>
+            <button class="filter-btn" data-filter="leadership" role="tab" aria-selected="false">Product &amp; Leadership</button>
+            <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Institutional Systems</button>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <!-- Pillar 1: Enterprise AI & Data (Featured Full-Width) -->
+          <article class="card card-wide" data-category="enterprise">
+            <div class="card-meta">
+              <span class="pill">Enterprise AI &amp; Data Delivery</span>
+              <span class="meta-date">Inferno Trading Inc. &middot; 2024 – 2026</span>
+            </div>
+            <h3>Electricity Price Forecasting &amp; Serverless Snowflake Platform</h3>
+            <p class="card-subtitle">
+              Turning complex Ontario power-grid forecasting models into clean data pipelines and desktop tools
+              that non-technical energy clients can run independently.
+            </p>
+
+            <!-- Clean SVG Architecture Diagram -->
+            <div class="diagram-box" aria-label="Architecture diagram of Snowflake forecasting pipeline">
+              <svg viewBox="0 0 880 148" class="arch-svg" role="img" aria-labelledby="arch-title">
+                <title id="arch-title">End-to-end electricity forecasting and Snowflake delivery architecture</title>
+                <defs>
+                  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#184E45" />
+                  </marker>
+                </defs>
+
+                <!-- Node 1 -->
+                <rect x="12" y="24" width="182" height="98" rx="8" fill="#FFFFFF" stroke="#D4CFC2" stroke-width="1.2" />
+                <text x="26" y="47" class="svg-tag">01 / INGESTION</text>
+                <text x="26" y="70" class="svg-title">35+ IESO Feeds</text>
+                <text x="26" y="90" class="svg-desc">High-frequency market</text>
+                <text x="26" y="106" class="svg-desc">APIs &amp; grid reports</text>
+
+                <line x1="194" y1="73" x2="228" y2="73" stroke="#184E45" stroke-width="1.5" marker-end="url(#arrow)" />
+
+                <!-- Node 2 -->
+                <rect x="234" y="24" width="194" height="98" rx="8" fill="#FFFFFF" stroke="#D4CFC2" stroke-width="1.2" />
+                <text x="248" y="47" class="svg-tag">02 / DATA PLATFORM</text>
+                <text x="248" y="70" class="svg-title">Snowflake &amp; Snowpark</text>
+                <text x="248" y="90" class="svg-desc">Serverless ETL, native procs</text>
+                <text x="248" y="106" class="svg-desc">&amp; incremental feature store</text>
+
+                <line x1="428" y1="73" x2="462" y2="73" stroke="#184E45" stroke-width="1.5" marker-end="url(#arrow)" />
+
+                <!-- Node 3 -->
+                <rect x="468" y="24" width="188" height="98" rx="8" fill="#FFFFFF" stroke="#D4CFC2" stroke-width="1.2" />
+                <text x="482" y="47" class="svg-tag">03 / MODELLING</text>
+                <text x="482" y="70" class="svg-title">Price Forecasting</text>
+                <text x="482" y="90" class="svg-desc">Real-time, day-ahead (100+</text>
+                <text x="482" y="106" class="svg-desc">nodes) &amp; 25-yr scenarios</text>
+
+                <line x1="656" y1="73" x2="690" y2="73" stroke="#184E45" stroke-width="1.5" marker-end="url(#arrow)" />
+
+                <!-- Node 4 (Highlighted Client Delivery) -->
+                <rect x="696" y="24" width="172" height="98" rx="8" fill="#EBF3F1" stroke="#184E45" stroke-width="1.4" />
+                <text x="710" y="47" class="svg-tag svg-tag-accent">04 / CLIENT LAYER</text>
+                <text x="710" y="70" class="svg-title">Effortless Access</text>
+                <text x="710" y="90" class="svg-desc">Daily LMP feeds &amp; PyQt6</text>
+                <text x="710" y="106" class="svg-desc">forecast &amp; driver GUIs</text>
+              </svg>
+            </div>
+
+            <div class="case-columns">
+              <div>
+                <h4>The Problem</h4>
+                <p>
+                  Energy procurement teams needed accurate short-term and 25-year electricity forecasts across Ontario
+                  grid markets, but a raw forecast curve is not enough on its own if stakeholders cannot inspect the
+                  time frames they care about or understand what is driving the numbers.
+                </p>
+              </div>
+              <div>
+                <h4>What I Built &amp; Aligned</h4>
+                <p>
+                  For the 25-year forecasting product, I sat directly with non-technical stakeholders to gather
+                  feedback and shipped a PyQt6 GUI where they could explore forecasts, filter custom time frames, and
+                  see the key drivers behind the predictions. For the real-time and day-ahead market models, I built a
+                  serverless Snowflake and Snowpark ETL feature store (35+ IESO report types) as the delivery layer so
+                  clients could pull updated daily forecasts for their Locational Marginal Prices (LMPs).
+                </p>
+              </div>
+              <div>
+                <h4>Impact</h4>
+                <p>
+                  Gave non-technical energy clients a clear, self-serve way to explore 25-year forecast drivers across
+                  custom date windows, delivered reliable daily LMP forecasts across 100+ Ontario locations through
+                  Snowflake, and improved pipeline reliability and compute efficiency via incremental loading and
+                  caching.
+                </p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span>Snowflake &amp; Snowpark</span>
+              <span>Python</span>
+              <span>SQL</span>
+              <span>PyTorch</span>
+              <span>PyQt6</span>
+              <span>Stakeholder Delivery</span>
+            </div>
+          </article>
+
+          <!-- Pillar 2A: Autonomous Drone Control (Featured Interactive Full-Width) -->
+          <article class="card card-wide" data-category="research">
+            <div class="card-meta">
+              <span class="pill">Research &amp; Open Source</span>
+              <span class="meta-date">Biomedical Data Science Lab (Dr. Yifeng Li), Brock &middot; Oct 2026 – Present</span>
+            </div>
+            <div class="drone-layout">
+              <div class="drone-copy">
+                <h3>Sim-to-Real Autonomous Drone Control</h3>
+                <p class="card-subtitle">
+                  Co-first author (manuscript in preparation) on a compact neural flight controller trained entirely
+                  in simulation and validated in 590 real-world flights with zero crashes.
+                </p>
+                <ul class="clean-list">
+                  <li>
+                    <strong>Motor-level RL without PID:</strong> Trained a lightweight neural network mapping onboard
+                    state estimates directly to rotor speeds at <strong>100 Hz</strong> on a 41 g Crazyflie 2.1 Brushless.
+                  </li>
+                  <li>
+                    <strong>System identification &amp; noise modelling:</strong> Identified dynamics from hover logs,
+                    built domain randomization from measured sensor noise, and replaced action history with measured
+                    rotor speeds to simplify policy inputs.
+                  </li>
+                  <li>
+                    <strong>Multi-objective benchmarking:</strong> Designed reward sets balancing tracking, smoothness,
+                    safety, and time efficiency to benchmark 8 gradient-aggregation methods across 8 trajectory tasks
+                    (6 unseen during training).
+                  </li>
+                  <li>
+                    <strong>590 real flights, 0 crashes:</strong> Conducted every physical flight attempt; a new
+                    multi-objective method scored best overall across every reward set. Currently extending to
+                    onboard vision-based indoor obstacle flight.
+                  </li>
+                </ul>
+                <div class="tag-row">
+                  <span>Multi-Objective RL</span>
+                  <span>Sim-to-Real</span>
+                  <span>System Identification</span>
+                  <span>Crazyflie Firmware</span>
+                  <span>Motion Capture</span>
+                </div>
+              </div>
+
+              <!-- Interactive Lightweight 3D Trajectory Visualizer -->
+              <div class="sim-panel">
+                <div class="sim-header">
+                  <div>
+                    <span class="sim-eyebrow">Interactive Trajectory Preview</span>
+                    <div class="sim-title" id="sim-traj-name">Descending Helix</div>
+                  </div>
+                  <button type="button" class="sim-play-btn" id="sim-toggle" aria-label="Pause trajectory animation">
+                    Pause
+                  </button>
+                </div>
+
+                <div class="sim-canvas-wrap">
+                  <canvas id="drone-canvas" width="460" height="320" aria-label="Animated 3D drone trajectory preview"></canvas>
+                </div>
+
+                <div class="sim-controls" role="group" aria-label="Select drone test trajectory">
+                  <button type="button" class="traj-btn is-active" data-traj="helix">Descending Helix</button>
+                  <button type="button" class="traj-btn" data-traj="sine">Vertical Sine Wave</button>
+                  <button type="button" class="traj-btn" data-traj="lissajous">Lissajous 3:2</button>
+                </div>
+
+                <div class="sim-telemetry">
+                  <span><strong>100 Hz</strong> Control</span>
+                  <span><strong>41 g</strong> Crazyflie</span>
+                  <span><strong>590</strong> Flights</span>
+                  <span><strong>0</strong> Crashes</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pillar 2B: TorchJD & PyTorch Conf + Honours Thesis -->
+          <article class="card" data-category="research">
+            <div class="card-meta">
+              <span class="pill">Research &amp; Open Source</span>
+              <span class="meta-date">Simplex Lab &amp; Brock CS &middot; 2025 – Present</span>
+            </div>
+            <h3>TorchJD Maintainer &amp; PyTorch Conference NA 2026</h3>
+            <p class="card-body">
+              Code owner and maintainer of the aggregation package in <strong>TorchJD</strong>, an open-source PyTorch
+              library for Jacobian descent in multi-task and multi-objective learning. Implemented four gradient
+              aggregation methods from the research literature, refactored internal aggregator state, and review
+              external contributions alongside core maintainers.
+            </p>
+
+            <a class="talk-card" href="https://youtu.be/4PxMVGJY9CQ?si=32miSAed6A386AYY" target="_blank" rel="noopener">
+              <div class="talk-play" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M4.5 3.2L12.8 8L4.5 12.8V3.2Z" fill="currentColor" />
+                </svg>
+              </div>
+              <div class="talk-info">
+                <span class="talk-kicker">PyTorch Conference North America 2026 &middot; San Jose</span>
+                <span class="talk-title">Watch Presentation on YouTube &nearr;</span>
+              </div>
+            </a>
+
+            <div class="mini-note">
+              <strong>Honours Thesis (Dr. Beatrice Ombuki-Berman):</strong> Comparative study of geometry-aware
+              latent-space regularizers for model-based RL using multi-objective optimization (TorchJD), presented at
+              the Faculty of Mathematics and Science Conference.
+            </div>
+
+            <div class="tag-row">
+              <span>PyTorch</span>
+              <span>TorchJD</span>
+              <span>Open-Source Ownership</span>
+              <span>Technical Speaking</span>
+            </div>
+          </article>
+
+          <!-- Pillar 3A: Campus Navigation App -->
+          <article class="card" data-category="leadership">
+            <div class="card-meta">
+              <span class="pill">Product &amp; Leadership</span>
+              <span class="meta-date">Brock University &middot; Jan – Jun 2026</span>
+            </div>
+            <h3>Campus Navigation App (Product Lead)</h3>
+            <p class="card-body">
+              Led a student-initiated indoor navigation app for Brock, owning product vision, modular roadmap, and
+              feature priorities across five technical sub-teams while managing expectations with faculty, university
+              administration, and engineering society leadership.
+            </p>
+
+            <!-- Compact Hub-and-Spoke Alignment Diagram -->
+            <div class="mini-diagram" aria-label="Stakeholder and sub-team alignment diagram">
+              <div class="mini-col">
+                <span class="mini-col-label">University Stakeholders</span>
+                <span class="mini-chip">Faculty</span>
+                <span class="mini-chip">Administration</span>
+                <span class="mini-chip">Engineering Society</span>
+              </div>
+              <div class="mini-bridge" aria-hidden="true">
+                <span>&larr;</span>
+                <small>Product Lead</small>
+                <span>&rarr;</span>
+              </div>
+              <div class="mini-col">
+                <span class="mini-col-label">5 Technical Sub-Teams</span>
+                <span class="mini-chip">Mobile &amp; Backend</span>
+                <span class="mini-chip">Indoor Mapping</span>
+                <span class="mini-chip">UI/UX &amp; QA</span>
+              </div>
+            </div>
+
+            <p class="card-body">
+              My core responsibility was translation in both directions: turning institutional priorities into clear
+              technical specs, and turning engineering constraints into practical options for decision-makers. The
+              platform was also designed for modular expansion into room booking, food ordering, and campus services.
+            </p>
+
+            <div class="tag-row">
+              <span>Product Roadmapping</span>
+              <span>5 Sub-Teams</span>
+              <span>Stakeholder Alignment</span>
+            </div>
+          </article>
+
+          <!-- Pillar 3B: Brock CS Club President & CS Games 2026 -->
+          <article class="card" data-category="leadership">
+            <div class="card-meta">
+              <span class="pill">Product &amp; Leadership</span>
+              <span class="meta-date">Brock Computer Science Club &middot; Sept 2025 – Apr 2026</span>
+            </div>
+            <h3>CS Club President &amp; CS Games 2026</h3>
+            <p class="card-body">
+              Managed a 12+ member executive team across communications, events, finance, and web. Organized a
+              flagship inter-society event for <strong>200+ attendees</strong> across four student organizations,
+              partnering with startup founders and industry executives for technical workshops and panels.
+            </p>
+            <div class="highlight-box">
+              <strong>Aligning 3 Institutional Parties:</strong> To restore post-pandemic funding for intercollegiate
+              competitions across Ontario and Quebec (ICPC, CS Games, CTF), I aligned the student body, the Department
+              of Computer Science, and the Dean of Mathematics and Science around each group’s priorities. I organized
+              and selected our Brock delegation for CS Games 2026 (where I competed in technical events and our
+              teammates won <strong>1st place in the AI competition</strong>), helping establish ongoing funding for
+              future teams.
+            </div>
+            <div class="tag-row">
+              <span>Team Leadership (12+)</span>
+              <span>200+ Attendee Event</span>
+              <span>Stakeholder Negotiation</span>
+            </div>
+          </article>
+
+          <!-- Pillar 4: Institutional Systems (Brock FMS) -->
+          <article class="card" data-category="systems">
+            <div class="card-meta">
+              <span class="pill">Institutional Systems</span>
+              <span class="meta-date">Brock Faculty of Mathematics &amp; Science &middot; Aug – Dec 2026</span>
+            </div>
+            <h3>Student Engagement, Communications &amp; Technical Coordinator</h3>
+            <p class="card-body">
+              Served as the primary liaison between the Dean’s Office and Faculty student clubs, coordinating
+              communication, cross-departmental collaboration, and annual resource distribution while replacing manual
+              administrative workflows with practical internal tools.
+            </p>
+            <ul class="clean-list">
+              <li>
+                <strong>Automated Engagement Dashboard:</strong> Built reporting tools to track club participation,
+                events, and community activities, cutting recurring administrative overhead.
+              </li>
+              <li>
+                <strong>Faculty Room-Booking System:</strong> Built and maintained a booking and tracking platform with
+                clear operating procedures for student organizations sharing a Faculty-wide hub.
+              </li>
+              <li>
+                <strong>Succession &amp; Continuity:</strong> Documented annual processes, systems, and institutional
+                contacts while mentoring an emerging student leader to take over the role.
+              </li>
+            </ul>
+            <div class="tag-row">
+              <span>Internal Tooling</span>
+              <span>Dashboards</span>
+              <span>Dean’s Office Liaison</span>
+              <span>Mentoring</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I Work -->
+    <section id="approach" class="section section-tinted">
+      <div class="container">
+        <div class="section-head-simple">
+          <p class="eyebrow">How I Work</p>
+          <h2>Technical rigour means little if nobody can use what you built.</h2>
+        </div>
+
+        <div class="approach-grid">
+          <div class="approach-card">
+            <span class="approach-num">01</span>
+            <h3>Build the Real System</h3>
+            <p>
+              I write predictions down before running experiments, validate models on noisy real-world data and
+              physical hardware, and report failed hypotheses honestly. Engineering credibility starts with shipping
+              things that actually hold up in production.
+            </p>
+          </div>
+          <div class="approach-card">
+            <span class="approach-num">02</span>
+            <h3>Make Complexity Effortless</h3>
+            <p>
+              As models grow more capable, the real bottleneck shifts to usability. Whether through a clean desktop
+              interface or an automated Snowflake pipeline, I design around how non-technical users actually think and
+              make decisions.
+            </p>
+          </div>
+          <div class="approach-card">
+            <span class="approach-num">03</span>
+            <h3>Get People on the Same Page</h3>
+            <p>
+              I naturally connect dots across silos, linking research labs across departments, connecting industry teams
+              with open-source maintainers, and keeping engineers, executives, and university leadership aligned around
+              clear trade-offs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s talk.</h2>
+          <p class="contact-copy">
+            Open to early-career <strong>Forward Deployed Engineer</strong>, <strong>Solutions Engineer</strong>,
+            <strong>Applied AI</strong>, and <strong>Technical Product</strong> conversations, as well as connecting
+            around PyTorch, Snowflake, energy forecasting, and robotics.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:patelkhush433@gmail.com">patelkhush433@gmail.com</a>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/khush-patel-820197262/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+            <a href="https://github.com/KhusPatel4450" target="_blank" rel="noopener">GitHub &nearr;</a>
+            <a href="https://youtu.be/4PxMVGJY9CQ?si=32miSAed6A386AYY" target="_blank" rel="noopener">PyTorch Talk &nearr;</a>
+            <a href="assets/Khush_Patel_Resume.pdf" target="_blank" rel="noopener">1-Page Resume &nearr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Khush Patel</span>
+      <span>Built as a lightweight static site &middot; Zero trackers</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
